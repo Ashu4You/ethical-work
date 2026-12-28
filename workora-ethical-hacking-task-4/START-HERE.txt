@@ -1,0 +1,101 @@
+WORKORA TASK KIT
+Ethical Hacking - Task 4 of 7: Penetration Testing Simulation
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will run a small, controlled penetration test on the training machine in
+your own lab: write and sign rules of engagement, choose one finding from
+your Task 3 scan, research it, confirm it with evidence, and write a
+professional report with a proof of concept and a fix that can be checked.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-pentest-guide.pdf
+    The four phases, rules of engagement, choosing and researching one
+    finding, confirming it safely in your lab, trustworthy evidence, writing
+    the proof of concept (with a worked example), the fix and how to verify
+    it, clean-up, and common problems.
+- 2-pentest-report-template.docx
+    Your report: executive summary, scope and rules, method, the finding,
+    the proof of concept, remediation and verification, clean-up, and the
+    evidence appendix.
+- 3-rules-of-engagement.docx
+    The rules you set and sign before testing: people, scope, time window,
+    what is allowed and not, stop conditions and evidence.
+- 4-evidence-log.xlsx
+    A numbered, timed log of every action, what it showed, the screenshot
+    file and its SHA256 hash, with two example rows.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-pentest-guide.pdf up to "Step 3".
+2.  Fill in and sign 3-rules-of-engagement.docx. Take a snapshot of the
+    target.
+3.  Choose one finding from your Task 3 scan and research it in NVD; write
+    section 4 of the report.
+4.  Confirm the finding in your lab, following the official training
+    material, and log every action in 4-evidence-log.xlsx with its
+    screenshot.
+5.  Write the proof of concept, the remediation and how to verify it.
+6.  Restore the snapshot, finish 2-pentest-report-template.docx and save it
+    as PDF.
+
+WHAT TO HAND IN
+---------------
+- A link to your penetration test report as a PDF (Google Drive or similar),
+  with the signed rules of engagement and the evidence log attached or
+  included.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Only the one target address in your lab was tested, as your signed rules
+    say.
+[ ] The finding has its CVE, CVSS score and fixed version, and a proof of
+    concept with figures.
+[ ] Impact was shown with read-only commands only; nothing on the target was
+    changed.
+[ ] The fix says what to do, what to do until then, and how to check it
+    worked.
+[ ] Your name and "Workora Ethical Hacking, Task 4" are on the first page.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- NIST SP 800-115: technical guide to security testing
+    https://csrc.nist.gov/pubs/sp/800/115/final
+    The four phases of a penetration test, and a rules-of-engagement
+    template in Appendix B.
+- Rapid7: Metasploitable 2 exploitability guide
+    https://docs.rapid7.com/metasploit/metasploitable-2-exploitability-guide/
+    The official training material for the target machine in your lab.
+- Metasploit documentation
+    https://docs.metasploit.com/
+    The official documentation of the framework on your Kali machine.
+- NVD: CVE-2011-2523
+    https://nvd.nist.gov/vuln/detail/CVE-2011-2523
+    The record for the vsftpd 2.3.4 backdoor, with its CVSS score.
+- NVD: vulnerability search
+    https://nvd.nist.gov/vuln/search
+    Research any other finding you choose.
+- FIRST: the standard itself (CVSS v3.1)
+    https://www.first.org/cvss/v3.1/specification-document
+    What each part of a CVSS vector means.
+
+PLEASE NOTE
+-----------
+- Practise only on your own lab machines and the files in this kit.
+  Scanning, testing or logging in to anything you do not own is against the
+  law in India (IT Act 2000, sections 43 and 66) and in most countries.
+- Take a snapshot of the target before you start and restore it when you
+  finish. Show impact with read-only commands only.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
