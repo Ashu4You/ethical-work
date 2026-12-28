@@ -1,0 +1,39 @@
+# Made-up DNS answers for practice (Workora Ethical Hacking kit). The addresses come from
+# 203.0.113.0/24 and 198.51.100.0/24, ranges kept for documentation: they belong to nobody.
+
+== nslookup saffronwing.example.com
+Server:         192.168.56.1
+Address:        192.168.56.1#53
+
+Non-authoritative answer:
+Name:   saffronwing.example.com
+Address: 203.0.113.20
+
+== nslookup -type=mx saffronwing.example.com
+saffronwing.example.com        mail exchanger = 10 mail.saffronwing.example.com.
+saffronwing.example.com        mail exchanger = 20 mx2.mailhost.example.com.
+
+== nslookup -type=ns saffronwing.example.com
+saffronwing.example.com        nameserver = ns1.saffronwing.example.com.
+saffronwing.example.com        nameserver = ns2.dnshost.example.com.
+
+== dig saffronwing.example.com TXT +short
+"v=spf1 ip4:203.0.113.25 include:mailhost.example.com ~all"
+"MS=ms48210731"
+"helpdesk-verification=7f3c91d2a8"
+
+== dig _dmarc.saffronwing.example.com TXT +short
+"v=DMARC1; p=none; rua=mailto:dmarc-reports@saffronwing.example.com"
+
+== host lookups for the subdomains found (see subdomains-saffronwing.txt)
+www.saffronwing.example.com             203.0.113.20
+mail.saffronwing.example.com            203.0.113.25
+vpn.saffronwing.example.com             203.0.113.30
+portal.saffronwing.example.com          203.0.113.21
+track.saffronwing.example.com           203.0.113.21
+api.saffronwing.example.com             203.0.113.22
+dev.saffronwing.example.com             198.51.100.17
+staging-portal.saffronwing.example.com  198.51.100.18
+jenkins.saffronwing.example.com         203.0.113.80
+old.saffronwing.example.com             203.0.113.44
+ftp.saffronwing.example.com             203.0.113.44

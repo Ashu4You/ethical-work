@@ -1,0 +1,113 @@
+WORKORA TASK KIT
+Ethical Hacking - Task 3 of 7: Networking & Reconnaissance
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will practise passive reconnaissance on made-up public records of
+Saffronwing Logistics, then scan the target in your own lab with Nmap (SYN
+scan, version and OS detection). You will read the results, look up
+potential vulnerabilities in NVD, map the network and rank its entry points
+in a reconnaissance report.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-recon-guide.pdf
+    Passive and active reconnaissance, WHOIS, DNS records and subdomains
+    (practice files), host discovery and scanning your lab with Nmap,
+    reading results, looking up vulnerabilities, the map, entry points, the
+    report and common problems.
+- 2-recon-report-template.docx
+    Your report: scope, passive findings, live hosts, the scan, potential
+    vulnerabilities, the map, ranked entry points, recommendations and the
+    evidence list.
+- practice/
+    Made-up practice data: WHOIS, DNS and subdomain results for Saffronwing
+    Logistics, and an Nmap scan of its test network in normal, XML and
+    grepable form. None of these addresses exist: never scan them.
+- tools/nmap_table.py
+    Reads an Nmap XML file and prints report-ready tables and a list of
+    ports worth a closer look. It never scans. Python 3 standard library
+    only.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-recon-guide.pdf up to "Part B".
+2.  Work through the three Saffronwing files in practice/ and note what each
+    record reveals.
+3.  Start your Task 2 lab. Find the live hosts with a ping scan, then scan
+    the target with -sS -sV -O and save the results with -oA.
+4.  Read practice/lab-scan.nmap first, then your own scan. Run
+    tools/nmap_table.py on both XML files.
+5.  Look up each service version in NVD, draw your map and rank the entry
+    points.
+6.  Write 2-recon-report-template.docx with your screenshots, and save it as
+    PDF.
+
+WHAT TO HAND IN
+---------------
+- A link to your reconnaissance report as a PDF (Google Drive or similar),
+  with your scan commands, results and screenshots in it.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Every address you scanned belongs to your own lab network.
+[ ] The passive section covers WHOIS, DNS and subdomains, each with what it
+    reveals.
+[ ] The scan uses -sS, -sV and -O, and the report shows the commands and
+    saved files.
+[ ] Potential vulnerabilities name CVE IDs from NVD; the map and ranked
+    entry points are included.
+[ ] Your name and "Workora Ethical Hacking, Task 3" are on the first page.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Nmap reference: port scanning basics
+    https://nmap.org/book/man-port-scanning-basics.html
+    The six port states and what each means.
+- Nmap reference: scan techniques
+    https://nmap.org/book/man-port-scanning-techniques.html
+    The SYN scan and why it needs root.
+- Nmap reference: version detection
+    https://nmap.org/book/man-version-detection.html
+    How -sV finds the program behind a port.
+- Nmap reference: OS detection
+    https://nmap.org/book/man-os-detection.html
+    How -O guesses the operating system.
+- Nmap reference: output
+    https://nmap.org/book/man-output.html
+    The -oA option and the three formats it saves.
+- NVD: vulnerability search
+    https://nvd.nist.gov/vuln/search
+    Look up CVEs for a product and version.
+- Kali tools: whois
+    https://www.kali.org/tools/whois/
+    The whois client on Kali.
+- Kali tools: sublist3r
+    https://www.kali.org/tools/sublist3r/
+    What Sublist3r does and its options.
+- RFC 5737: addresses for documentation
+    https://www.rfc-editor.org/rfc/rfc5737
+    Why the Saffronwing public addresses belong to nobody.
+
+PLEASE NOTE
+-----------
+- Practise only on your own lab machines and the files in this kit.
+  Scanning, testing or logging in to anything you do not own is against the
+  law in India (IT Act 2000, sections 43 and 66) and in most countries.
+- Saffronwing Logistics, its people, systems, addresses and every event in
+  this kit are made up for practice. Do not look them up or try them on the
+  internet.
+- tools/nmap_table.py needs Python 3, which Kali already has. It reads files
+  only.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

@@ -1,0 +1,28 @@
+# Made-up output in the style of Sublist3r, for practice (Workora Ethical Hacking kit).
+# Sublist3r collects subdomain names from public sources such as search engines. Run it only on a
+# domain you own or have written permission for; for this task, use this file.
+
+[-] Enumerating subdomains now for saffronwing.example.com
+[-] Searching now in Baidu..
+[-] Searching now in Yahoo..
+[-] Searching now in Google..
+[-] Searching now in Bing..
+[-] Searching now in Ask..
+[-] Searching now in Netcraft..
+[-] Searching now in DNSdumpster..
+[-] Searching now in Virustotal..
+[-] Searching now in ThreatCrowd..
+[-] Searching now in SSL Certificates..
+[-] Searching now in PassiveDNS..
+[-] Total Unique Subdomains Found: 11
+www.saffronwing.example.com
+api.saffronwing.example.com
+dev.saffronwing.example.com
+ftp.saffronwing.example.com
+jenkins.saffronwing.example.com
+mail.saffronwing.example.com
+old.saffronwing.example.com
+portal.saffronwing.example.com
+staging-portal.saffronwing.example.com
+track.saffronwing.example.com
+vpn.saffronwing.example.com

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Sat Dec  5 10:14:07 2026 as: nmap -sS -sV -O -oA lab-scan 172.16.40.0/24 -->
+<!-- Made-up practice output for the Workora Ethical Hacking kit: this network does not exist. -->
+<nmaprun scanner="nmap" args="nmap -sS -sV -O -oA lab-scan 172.16.40.0/24" start="1796372047" startstr="Sat Dec  5 10:14:07 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1000" services="1-1000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796372067" endtime="1796372162"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="172.16.40.1" addrtype="ipv4"/>
+<address addr="08:00:27:3A:10:01" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="gw.lab.saffronwing.example.com" type="PTR"/></hostnames>
+<ports><extraports state="closed" count="997"><extrareasons reason="reset" count="997" proto="tcp"/></extraports>
+<port protocol="tcp" portid="53"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="domain" product="dnsmasq" version="2.80" method="probed" conf="10"><cpe>cpe:/a:thekelleys:dnsmasq:2.80</cpe></service></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="lighttpd" version="1.4.53" method="probed" conf="10"><cpe>cpe:/a:lighttpd:lighttpd:1.4.53</cpe></service></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="lighttpd" version="1.4.53" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:lighttpd:lighttpd:1.4.53</cpe></service></port>
+</ports>
+<os><osmatch name="Linux 4.15 - 5.19" accuracy="100" line="0"></osmatch></os>
+<distance value="1"/>
+</host>
+<host starttime="1796372070" endtime="1796372165"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="172.16.40.10" addrtype="ipv4"/>
+<address addr="08:00:27:5C:21:0A" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="web01.lab.saffronwing.example.com" type="PTR"/></hostnames>
+<ports><extraports state="closed" count="996"><extrareasons reason="reset" count="996" proto="tcp"/></extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="7.2p2 Ubuntu 4ubuntu2.8" extrainfo="Ubuntu Linux; protocol 2.0" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:7.2p2</cpe></service></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache httpd" version="2.4.18" extrainfo="(Ubuntu)" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.18</cpe></service></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache httpd" version="2.4.18" extrainfo="(Ubuntu)" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.18</cpe></service></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache Tomcat" version="8.5.5" method="probed" conf="10"><cpe>cpe:/a:apache:tomcat:8.5.5</cpe></service></port>
+</ports>
+<os><osmatch name="Linux 3.2 - 4.9" accuracy="100" line="0"></osmatch></os>
+<distance value="1"/>
+</host>
+<host starttime="1796372073" endtime="1796372168"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="172.16.40.20" addrtype="ipv4"/>
+<address addr="08:00:27:8E:4B:14" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="files01.lab.saffronwing.example.com" type="PTR"/></hostnames>
+<ports><extraports state="closed" count="996"><extrareasons reason="reset" count="996" proto="tcp"/></extraports>
+<port protocol="tcp" portid="135"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="msrpc" product="Microsoft Windows RPC" method="probed" conf="10"><cpe>cpe:/o:microsoft:windows</cpe></service></port>
+<port protocol="tcp" portid="139"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="netbios-ssn" product="Microsoft Windows netbios-ssn" method="probed" conf="10"><cpe>cpe:/o:microsoft:windows</cpe></service></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="microsoft-ds" product="Microsoft Windows Server 2008 R2 - 2012 microsoft-ds" extrainfo="workgroup: SAFFRONWING" method="probed" conf="10"><cpe>cpe:/o:microsoft:windows</cpe></service></port>
+<port protocol="tcp" portid="3389"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ms-wbt-server" product="Microsoft Terminal Services" method="probed" conf="10"><cpe>cpe:/o:microsoft:windows</cpe></service></port>
+</ports>
+<os><osmatch name="Microsoft Windows Server 2012 R2" accuracy="100" line="0"></osmatch></os>
+<distance value="1"/>
+</host>
+<host starttime="1796372076" endtime="1796372171"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="172.16.40.30" addrtype="ipv4"/>
+<address addr="08:00:27:C1:77:1E" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="db01.lab.saffronwing.example.com" type="PTR"/></hostnames>
+<ports><extraports state="closed" count="997"><extrareasons reason="reset" count="997" proto="tcp"/></extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="7.6p1 Ubuntu 4ubuntu0.3" extrainfo="Ubuntu Linux; protocol 2.0" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:7.6p1</cpe></service></port>
+<port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="mysql" product="MySQL" version="5.7.33-0ubuntu0.18.04.1" method="probed" conf="10"><cpe>cpe:/a:mysql:mysql:5.7.33</cpe></service></port>
+<port protocol="tcp" portid="6379"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="redis" product="Redis key-value store" version="4.0.9" method="probed" conf="10"><cpe>cpe:/a:redislabs:redis:4.0.9</cpe></service></port>
+</ports>
+<os><osmatch name="Linux 4.15 - 5.19" accuracy="100" line="0"></osmatch></os>
+<distance value="1"/>
+</host>
+<host starttime="1796372079" endtime="1796372174"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="172.16.40.40" addrtype="ipv4"/>
+<address addr="08:00:27:2D:90:28" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="print01.lab.saffronwing.example.com" type="PTR"/></hostnames>
+<ports><extraports state="closed" count="996"><extrareasons reason="reset" count="996" proto="tcp"/></extraports>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="lighttpd" version="1.4.35" method="probed" conf="10"><cpe>cpe:/a:lighttpd:lighttpd:1.4.35</cpe></service></port>
+<port protocol="tcp" portid="515"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="printer" method="table" conf="3"></service></port>
+<port protocol="tcp" portid="631"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ipp" product="CUPS" version="2.2" method="probed" conf="10"><cpe>cpe:/a:apple:cups:2.2</cpe></service></port>
+<port protocol="tcp" portid="9100"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="jetdirect" method="table" conf="3"></service></port>
+</ports>
+<os><osmatch name="Linux 2.6.32 - 3.10" accuracy="100" line="0"></osmatch></os>
+<distance value="1"/>
+</host>
+<host starttime="1796372082" endtime="1796372177"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="172.16.40.50" addrtype="ipv4"/>
+<address addr="08:00:27:F4:03:32" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="build01.lab.saffronwing.example.com" type="PTR"/></hostnames>
+<ports><extraports state="closed" count="997"><extrareasons reason="reset" count="997" proto="tcp"/></extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="7.4" extrainfo="protocol 2.0" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:7.4</cpe></service></port>
+<port protocol="tcp" portid="2375"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="docker" product="Docker" version="19.03.5" extrainfo="API 1.40" method="probed" conf="10"><cpe>cpe:/a:docker:docker:19.03.5</cpe></service></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Jetty" version="9.4.z-SNAPSHOT" method="probed" conf="10"><cpe>cpe:/a:eclipse:jetty:9.4.z-snapshot</cpe></service></port>
+</ports>
+<os><osmatch name="Linux 3.10 - 4.11" accuracy="100" line="0"></osmatch></os>
+<distance value="1"/>
+</host>
+<host starttime="1796372085" endtime="1796372180"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="172.16.40.60" addrtype="ipv4"/>
+<address addr="08:00:27:6B:A9:3C" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="legacy01.lab.saffronwing.example.com" type="PTR"/></hostnames>
+<ports><extraports state="closed" count="996"><extrareasons reason="reset" count="996" proto="tcp"/></extraports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ftp" product="vsftpd" version="2.3.4" method="probed" conf="10"><cpe>cpe:/a:vsftpd:vsftpd:2.3.4</cpe></service></port>
+<port protocol="tcp" portid="23"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="telnet" product="Linux telnetd" method="probed" conf="10"><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="111"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="rpcbind" version="2" extrainfo="RPC #100000" method="probed" conf="10"></service></port>
+<port protocol="tcp" portid="2049"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="nfs" version="2-4" extrainfo="RPC #100003" method="probed" conf="10"></service></port>
+</ports>
+<os><osmatch name="Linux 2.6.9 - 2.6.33" accuracy="100" line="0"></osmatch></os>
+<distance value="1"/>
+</host>
+<host starttime="1796372088" endtime="1796372183"><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="172.16.40.200" addrtype="ipv4"/>
+<hostnames></hostnames>
+<ports><extraports state="closed" count="1000"><extrareasons reason="reset" count="1000" proto="tcp"/></extraports>
+</ports>
+<distance value="0"/>
+</host>
+<runstats><finished time="1796372191" timestr="Sat Dec  5 10:16:31 2026" summary="Nmap done at Sat Dec  5 10:16:31 2026; 256 IP addresses (8 hosts up) scanned in 144.12 seconds" elapsed="144.12" exit="success"/><hosts up="8" down="248" total="256"/></runstats>
+</nmaprun>

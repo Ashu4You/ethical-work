@@ -1,0 +1,117 @@
+# Nmap 7.95 scan initiated Sat Dec  5 10:14:07 2026 as: nmap -sS -sV -O -oA lab-scan 172.16.40.0/24
+Nmap scan report for gw.lab.saffronwing.example.com (172.16.40.1)
+Host is up (0.00041s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT    STATE SERVICE  VERSION
+53/tcp  open  domain   dnsmasq 2.80
+80/tcp  open  http     lighttpd 1.4.53
+443/tcp open  ssl/http lighttpd 1.4.53
+MAC Address: 08:00:27:3A:10:01 (Oracle VirtualBox virtual NIC)
+Device type: general purpose|router
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 1 hop
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for web01.lab.saffronwing.example.com (172.16.40.10)
+Host is up (0.00052s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE  VERSION
+22/tcp   open  ssh      OpenSSH 7.2p2 Ubuntu 4ubuntu2.8 (Ubuntu Linux; protocol 2.0)
+80/tcp   open  http     Apache httpd 2.4.18 ((Ubuntu))
+443/tcp  open  ssl/http Apache httpd 2.4.18 ((Ubuntu))
+8080/tcp open  http     Apache Tomcat 8.5.5
+MAC Address: 08:00:27:5C:21:0A (Oracle VirtualBox virtual NIC)
+Device type: general purpose
+Running: Linux 3.X|4.X
+OS CPE: cpe:/o:linux:linux_kernel:3 cpe:/o:linux:linux_kernel:4
+OS details: Linux 3.2 - 4.9
+Network Distance: 1 hop
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for files01.lab.saffronwing.example.com (172.16.40.20)
+Host is up (0.00063s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE       VERSION
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds  Microsoft Windows Server 2008 R2 - 2012 microsoft-ds (workgroup: SAFFRONWING)
+3389/tcp open  ms-wbt-server Microsoft Terminal Services
+MAC Address: 08:00:27:8E:4B:14 (Oracle VirtualBox virtual NIC)
+Device type: general purpose
+Running: Microsoft Windows 2012
+OS CPE: cpe:/o:microsoft:windows_server_2012:r2
+OS details: Microsoft Windows Server 2012 R2
+Network Distance: 1 hop
+Service Info: Host: FILES01; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for db01.lab.saffronwing.example.com (172.16.40.30)
+Host is up (0.00047s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     OpenSSH 7.6p1 Ubuntu 4ubuntu0.3 (Ubuntu Linux; protocol 2.0)
+3306/tcp open  mysql   MySQL 5.7.33-0ubuntu0.18.04.1
+6379/tcp open  redis   Redis key-value store 4.0.9
+MAC Address: 08:00:27:C1:77:1E (Oracle VirtualBox virtual NIC)
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 1 hop
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for print01.lab.saffronwing.example.com (172.16.40.40)
+Host is up (0.0011s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE    VERSION
+80/tcp   open  http       lighttpd 1.4.35
+515/tcp  open  printer
+631/tcp  open  ipp        CUPS 2.2
+9100/tcp open  jetdirect?
+MAC Address: 08:00:27:2D:90:28 (Oracle VirtualBox virtual NIC)
+Device type: printer
+Running: Linux 2.6.X|3.X
+OS CPE: cpe:/o:linux:linux_kernel:2.6 cpe:/o:linux:linux_kernel:3
+OS details: Linux 2.6.32 - 3.10
+Network Distance: 1 hop
+
+Nmap scan report for build01.lab.saffronwing.example.com (172.16.40.50)
+Host is up (0.00058s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     OpenSSH 7.4 (protocol 2.0)
+2375/tcp open  docker  Docker 19.03.5 (API 1.40)
+8080/tcp open  http    Jetty 9.4.z-SNAPSHOT
+MAC Address: 08:00:27:F4:03:32 (Oracle VirtualBox virtual NIC)
+Device type: general purpose
+Running: Linux 3.X|4.X
+OS CPE: cpe:/o:linux:linux_kernel:3 cpe:/o:linux:linux_kernel:4
+OS details: Linux 3.10 - 4.11
+Network Distance: 1 hop
+
+Nmap scan report for legacy01.lab.saffronwing.example.com (172.16.40.60)
+Host is up (0.00071s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE VERSION
+21/tcp   open  ftp     vsftpd 2.3.4
+23/tcp   open  telnet  Linux telnetd
+111/tcp  open  rpcbind 2 (RPC #100000)
+2049/tcp open  nfs     2-4 (RPC #100003)
+MAC Address: 08:00:27:6B:A9:3C (Oracle VirtualBox virtual NIC)
+Device type: general purpose
+Running: Linux 2.6.X
+OS CPE: cpe:/o:linux:linux_kernel:2.6
+OS details: Linux 2.6.9 - 2.6.33
+Network Distance: 1 hop
+Service Info: Host: legacy01; OS: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.16.40.200
+Host is up.
+All 1000 scanned ports on 172.16.40.200 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+Too many fingerprints match this host to give specific OS details
+Network Distance: 0 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec  5 10:16:31 2026 -- 256 IP addresses (8 hosts up) scanned in 144.12 seconds
