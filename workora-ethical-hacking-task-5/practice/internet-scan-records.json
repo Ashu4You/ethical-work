@@ -1,0 +1,410 @@
+{
+  "_note": "Made-up records in the style of an internet-scanning search engine (Workora Ethical Hacking kit, Task 5). Such engines connect to public addresses and save what each service answers. Every address here is from a documentation range and belongs to nobody.",
+  "query": "hostname:saffronwing.example.com",
+  "total": 17,
+  "matches": [
+    {
+      "ip_str": "203.0.113.20",
+      "port": 80,
+      "transport": "tcp",
+      "hostnames": [
+        "www.saffronwing.example.com",
+        "saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "nginx",
+      "version": "1.18.0",
+      "os": null,
+      "data": "HTTP/1.1 301 Moved Permanently\nServer: nginx/1.18.0\nLocation: https://www.saffronwing.example.com/"
+    },
+    {
+      "ip_str": "203.0.113.20",
+      "port": 443,
+      "transport": "tcp",
+      "hostnames": [
+        "www.saffronwing.example.com",
+        "saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "nginx",
+      "version": "1.18.0",
+      "os": null,
+      "data": "HTTP/1.1 200 OK\nServer: nginx/1.18.0\nX-Powered-By: PHP/7.2.24\nLink: <https://www.saffronwing.example.com/wp-json/>",
+      "http": {
+        "title": "Saffronwing Logistics | Freight and warehousing across India"
+      },
+      "ssl": {
+        "subject_cn": "www.saffronwing.example.com",
+        "issuer_cn": "Example TLS CA R2",
+        "expires": "2026-12-04",
+        "expired": false
+      }
+    },
+    {
+      "ip_str": "203.0.113.21",
+      "port": 443,
+      "transport": "tcp",
+      "hostnames": [
+        "portal.saffronwing.example.com",
+        "track.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "Apache Tomcat",
+      "version": "8.5.5",
+      "os": null,
+      "data": "HTTP/1.1 200 OK\nContent-Type: text/html;charset=UTF-8\nSet-Cookie: JSESSIONID=(value removed); Path=/",
+      "http": {
+        "title": "Customer Portal - Sign in"
+      },
+      "ssl": {
+        "subject_cn": "portal.saffronwing.example.com",
+        "issuer_cn": "Example TLS CA R2",
+        "expires": "2027-01-06",
+        "expired": false
+      }
+    },
+    {
+      "ip_str": "203.0.113.22",
+      "port": 443,
+      "transport": "tcp",
+      "hostnames": [
+        "api.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "nginx",
+      "version": null,
+      "os": null,
+      "data": "HTTP/1.1 200 OK\nServer: nginx\nContent-Type: application/json\n\n{\"service\": \"saffronwing-api\", \"version\": \"2.3.1\", \"status\": \"ok\", \"docs\": \"/swagger-ui.html\"}",
+      "ssl": {
+        "subject_cn": "api.saffronwing.example.com",
+        "issuer_cn": "Example TLS CA R2",
+        "expires": "2026-09-30",
+        "expired": true
+      }
+    },
+    {
+      "ip_str": "203.0.113.25",
+      "port": 25,
+      "transport": "tcp",
+      "hostnames": [
+        "mail.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "Postfix smtpd",
+      "version": null,
+      "os": null,
+      "data": "220 mail.saffronwing.example.com ESMTP Postfix (Ubuntu)"
+    },
+    {
+      "ip_str": "203.0.113.25",
+      "port": 993,
+      "transport": "tcp",
+      "hostnames": [
+        "mail.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "Dovecot imapd",
+      "version": null,
+      "os": null,
+      "data": "* OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE AUTH=PLAIN] Dovecot (Ubuntu) ready.",
+      "ssl": {
+        "subject_cn": "mail.saffronwing.example.com",
+        "issuer_cn": "Example TLS CA R2",
+        "expires": "2026-11-23",
+        "expired": true
+      }
+    },
+    {
+      "ip_str": "203.0.113.30",
+      "port": 443,
+      "transport": "tcp",
+      "hostnames": [
+        "vpn.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "SSL VPN login page",
+      "version": null,
+      "os": null,
+      "data": "HTTP/1.1 200 OK\nContent-Type: text/html",
+      "http": {
+        "title": "Remote Access - Please Login"
+      },
+      "ssl": {
+        "subject_cn": "vpn.saffronwing.example.com",
+        "issuer_cn": "Example TLS CA R2",
+        "expires": "2027-03-11",
+        "expired": false
+      }
+    },
+    {
+      "ip_str": "203.0.113.44",
+      "port": 21,
+      "transport": "tcp",
+      "hostnames": [
+        "ftp.saffronwing.example.com",
+        "old.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "vsftpd",
+      "version": "3.0.3",
+      "os": null,
+      "data": "220 Welcome to the Saffronwing file server.\n230 Login successful. (anonymous login accepted)\nDirectory listing: backup  public  rates-archive  uploads"
+    },
+    {
+      "ip_str": "203.0.113.44",
+      "port": 80,
+      "transport": "tcp",
+      "hostnames": [
+        "old.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "Apache httpd",
+      "version": "2.2.22",
+      "os": null,
+      "data": "HTTP/1.1 200 OK\nServer: Apache/2.2.22 (Ubuntu)\nContent-Type: text/html",
+      "http": {
+        "title": "Index of /backup"
+      }
+    },
+    {
+      "ip_str": "203.0.113.60",
+      "port": 3389,
+      "transport": "tcp",
+      "hostnames": [],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "Remote Desktop Protocol",
+      "version": null,
+      "os": "Windows Server 2012 R2",
+      "data": "Remote Desktop Protocol\nNetwork Level Authentication: not required",
+      "ssl": {
+        "subject_cn": "FILES01.corp.saffronwing.internal",
+        "issuer_cn": "FILES01.corp.saffronwing.internal",
+        "expires": "2027-05-02",
+        "expired": false
+      }
+    },
+    {
+      "ip_str": "203.0.113.80",
+      "port": 8080,
+      "transport": "tcp",
+      "hostnames": [
+        "jenkins.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "Jetty",
+      "version": "9.4.z-SNAPSHOT",
+      "os": null,
+      "data": "HTTP/1.1 200 OK\nServer: Jetty(9.4.z-SNAPSHOT)\nX-Jenkins: 2.150.1\nX-Hudson: 1.395",
+      "http": {
+        "title": "Dashboard [Jenkins]"
+      }
+    },
+    {
+      "ip_str": "203.0.113.81",
+      "port": 443,
+      "transport": "tcp",
+      "hostnames": [
+        "git.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "nginx",
+      "version": null,
+      "os": null,
+      "data": "HTTP/1.1 302 Found\nServer: nginx\nLocation: https://git.saffronwing.example.com/users/sign_in",
+      "http": {
+        "title": "Sign in - GitLab"
+      },
+      "ssl": {
+        "subject_cn": "git.saffronwing.example.com",
+        "issuer_cn": "Example TLS CA R2",
+        "expires": "2027-01-27",
+        "expired": false
+      }
+    },
+    {
+      "ip_str": "203.0.113.90",
+      "port": 443,
+      "transport": "tcp",
+      "hostnames": [
+        "hr-payroll.saffronwing.example.com"
+      ],
+      "org": "Saffronwing Logistics Pvt Ltd",
+      "isp": "Example Telecom (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "Apache httpd",
+      "version": null,
+      "os": null,
+      "data": "HTTP/1.1 200 OK\nServer: Apache",
+      "http": {
+        "title": "PayrollPro - HR Login"
+      },
+      "ssl": {
+        "subject_cn": "hr-payroll.saffronwing.example.com",
+        "issuer_cn": "Example TLS CA R2",
+        "expires": "2027-06-14",
+        "expired": false
+      }
+    },
+    {
+      "ip_str": "198.51.100.17",
+      "port": 22,
+      "transport": "tcp",
+      "hostnames": [
+        "dev.saffronwing.example.com"
+      ],
+      "org": "Example Cloud Hosting (made up)",
+      "isp": "Example Cloud Hosting (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "OpenSSH",
+      "version": "7.4",
+      "os": null,
+      "data": "SSH-2.0-OpenSSH_7.4"
+    },
+    {
+      "ip_str": "198.51.100.17",
+      "port": 3306,
+      "transport": "tcp",
+      "hostnames": [
+        "dev.saffronwing.example.com"
+      ],
+      "org": "Example Cloud Hosting (made up)",
+      "isp": "Example Cloud Hosting (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "MySQL",
+      "version": "5.7.33",
+      "os": null,
+      "data": "MySQL server greeting: version 5.7.33-log"
+    },
+    {
+      "ip_str": "198.51.100.17",
+      "port": 6379,
+      "transport": "tcp",
+      "hostnames": [
+        "dev.saffronwing.example.com"
+      ],
+      "org": "Example Cloud Hosting (made up)",
+      "isp": "Example Cloud Hosting (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "Redis key-value store",
+      "version": "4.0.9",
+      "os": null,
+      "data": "# Server\nredis_version:4.0.9\nredis_mode:standalone\nos:Linux 4.15.0-112-generic x86_64\n# Keyspace\ndb0:keys=1832,expires=12\n(answered without a password)"
+    },
+    {
+      "ip_str": "198.51.100.18",
+      "port": 443,
+      "transport": "tcp",
+      "hostnames": [
+        "staging-portal.saffronwing.example.com"
+      ],
+      "org": "Example Cloud Hosting (made up)",
+      "isp": "Example Cloud Hosting (made up)",
+      "location": {
+        "city": "Pune",
+        "country_code": "IN"
+      },
+      "timestamp": "2026-11-24T03:12:45",
+      "product": "Apache Tomcat",
+      "version": "8.5.5",
+      "os": null,
+      "data": "HTTP/1.1 200 OK\nContent-Type: text/html;charset=UTF-8",
+      "http": {
+        "title": "STAGING - Customer Portal (test data)"
+      },
+      "ssl": {
+        "subject_cn": "staging-portal.saffronwing.example.com",
+        "issuer_cn": "Example TLS CA R2",
+        "expires": "2026-05-04",
+        "expired": true
+      }
+    }
+  ]
+}

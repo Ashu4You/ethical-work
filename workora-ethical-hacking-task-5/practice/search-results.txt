@@ -1,0 +1,64 @@
+# Made-up search-engine results, for practice (Workora Ethical Hacking kit, Task 5).
+# Each block is one query and what a search engine returned for it. The pages, files and people are invented.
+# Practise the search operators themselves on public documentation sites, never on a real company or person.
+
+== Query 1: site:saffronwing.example.com filetype:pdf
+1. Saffronwing Rate Card 2026
+   https://www.saffronwing.example.com/wp-content/uploads/2026/01/Saffronwing-Rate-Card-2026.pdf
+   Rates per kg for full-truck and part-load freight, Pune, Mumbai, Delhi NCR, Bengaluru ...
+2. Vendor Onboarding Guide
+   https://www.saffronwing.example.com/wp-content/uploads/2025/06/Vendor-Onboarding-Guide.pdf
+   Step 4: install the VPN client and connect to vpn.saffronwing.example.com with the vendor account your contact sends you.
+   New vendor accounts start with a temporary password that is the same for every vendor; change it ...
+3. Annual Safety Report 2025
+   https://www.saffronwing.example.com/wp-content/uploads/2026/02/Annual-Safety-Report-2025.pdf
+   Zero lost-time incidents at Chakan; forklift training for 46 staff; fire drill records ...
+
+== Query 2: site:saffronwing.example.com filetype:xlsx
+1. Driver Roster March
+   https://track.saffronwing.example.com/files/Driver-Roster-March.xlsx
+   Name | Mobile | Licence no. | Vehicle | Route | Shift ... 62 rows
+
+== Query 3: site:saffronwing.example.com -site:www.saffronwing.example.com
+1. Index of /backup
+   http://old.saffronwing.example.com/backup/
+   Index of /backup. Name, Last modified, Size. portal-db-2024-11.sql.gz 30-Nov-2024 412M.
+   wp-backup-2025.zip 02-Jan-2025 1.1G. rates-archive/ ...
+2. STAGING - Customer Portal (test data)
+   https://staging-portal.saffronwing.example.com/
+   Staging copy of the Saffronwing customer portal. Test accounts only. Build 2026.11.3-SNAPSHOT ...
+3. Dashboard [Jenkins]
+   http://jenkins.saffronwing.example.com:8080/
+   Build history. portal-deploy #412 (stable). tracking-api #198. nightly-db-backup #77 ...
+4. Customer Portal - Sign in
+   https://portal.saffronwing.example.com/login
+   Sign in with your customer ID. Drivers: sign in with your staff number ...
+5. PayrollPro - HR Login
+   https://hr-payroll.saffronwing.example.com/
+   PayrollPro 6.2 employee self-service. Payslips, leave, tax forms ...
+
+== Query 4: "@saffronwing.example.com" -site:saffronwing.example.com
+1. VPN client keeps disconnecting every 10 minutes - Network Admins Forum
+   https://forum.example.com/t/vpn-client-disconnects/88213
+   Posted by karan.sawant@saffronwing.example.com: since the firmware update our SSL VPN drops vendor sessions ...
+2. Logistics Tech Summit 2026 - attendee list (PDF)
+   https://events.example.com/lts2026/attendees.pdf
+   Arjun Mehendale, Finance Director, Saffronwing Logistics, arjun.mehendale@saffronwing.example.com ...
+3. Saffronwing Logistics - QuickQuote Freight Marketplace
+   https://quickquote.example.com/carriers/saffronwing-logistics
+   Verified carrier since 2019. Contact: sales@saffronwing.example.com. Account manager: Sameer Gokhale ...
+
+== Query 5: "saffronwing.example.com" "datasource"
+1. ananya-k/swl-portal-config: application.properties - Code Share
+   https://code.example.com/ananya-k/swl-portal-config/blob/main/application.properties
+   spring.datasource.url=jdbc:mysql://dev.saffronwing.example.com:3306/portal
+   spring.datasource.username=portal_app
+   spring.datasource.password=(a real password is in this public file; this kit leaves it out)
+
+== Query 6: site:saffronwing.example.com after:2026-06-01
+1. Saffronwing opens its second bonded warehouse at Bhiwandi
+   https://www.saffronwing.example.com/news/bhiwandi-warehouse/
+   Nov 2026. 1.2 lakh sq ft, run by Sameer Gokhale's operations team ...
+2. New customer portal with live GPS tracking
+   https://www.saffronwing.example.com/news/new-portal/
+   Jun 2026. Built in-house by Ravi Deshpande's IT team on Java and Tomcat ...

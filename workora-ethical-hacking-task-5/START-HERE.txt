@@ -1,0 +1,118 @@
+WORKORA TASK KIT
+Ethical Hacking - Task 5 of 7: OSINT Investigation
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will investigate Saffronwing Logistics, a made-up company, from a pack
+of public-looking records: its hosts and services, staff and email
+addresses, leaked credentials, software, documents and posts. You will score
+each exposure, map it to MITRE ATT&CK and write an OSINT exposure assessment
+with recommendations.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-osint-guide.pdf
+    What OSINT is and why defenders do it, the tools (theHarvester, Shodan,
+    Google search operators, Maltego, certificate logs, exiftool, breach
+    notices) and the practice file for each, then eight steps from planning
+    to recommendations, the report and common problems.
+- 2-exposure-report-template.docx
+    Your report: summary with the top risks, scope and method, hosts,
+    people, leaked credentials, technology, documents and posts, the entity
+    map, the risk assessment and recommendations.
+- 3-exposure-register.xlsx
+    One row per exposure with likelihood, impact and the risk and rating
+    worked out for you, a staff sheet, and the scales with the ATT&CK
+    techniques.
+- practice/
+    The made-up Saffronwing OSINT pack: saved web pages, theHarvester and
+    search-engine results, a certificate log, internet-scan records,
+    document metadata, breach notices, social posts, WHOIS and DNS. The
+    company, people and addresses are invented; do not look them up.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-osint-guide.pdf up to "Step 1", and write your scope.
+2.  Build the host table from the harvester file, certificate log, search
+    results and scan records.
+3.  List the people and email addresses in the Staff sheet of
+    3-exposure-register.xlsx; mark each address found or guessed.
+4.  Work through the breach notices, the technology clues, the document
+    metadata and the social posts.
+5.  Score every exposure in the Register sheet, draw your entity map and
+    write the recommendations.
+6.  Write 2-exposure-report-template.docx and save it as PDF.
+
+WHAT TO HAND IN
+---------------
+- A link to your OSINT exposure assessment report as a PDF (Google Drive or
+  similar), with your entity map and risk register in it.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] All your findings come from the practice files; you did not search for
+    Saffronwing or its people.
+[ ] Every exposure has a source, a score and a rating, and the top five lead
+    the summary.
+[ ] No password or other secret is copied into the report.
+[ ] Each recommendation says what to do, who does it and how to check it.
+[ ] Your name and "Workora Ethical Hacking, Task 5" are on the first page.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Kali tools: theHarvester
+    https://www.kali.org/tools/theharvester/
+    Its options and an example run.
+- Shodan: search filters
+    https://www.shodan.io/search/filters
+    Every filter the search engine understands.
+- Google Search Help: refine searches
+    https://support.google.com/websearch/answer/2466433
+    The search operators Google documents.
+- Maltego documentation
+    https://docs.maltego.com/en/support/home
+    How Maltego graphs and Transforms work.
+- Certificate Transparency
+    https://certificate.transparency.dev/
+    Why every public certificate is logged, and who watches the logs.
+- ExifTool
+    https://exiftool.org/
+    The metadata reader, and the file types it understands.
+- Have I Been Pwned: FAQs
+    https://haveibeenpwned.com/FAQs
+    How a breach-checking service works, and why it holds no passwords.
+- MITRE ATT&CK: Reconnaissance (TA0043)
+    https://attack.mitre.org/tactics/TA0043/
+    The techniques for your risk register.
+- Microsoft: inspect documents before sharing
+    https://support.microsoft.com/en-us/office/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks-356b7b5d-77af-44fe-a07f-9aa4d085966f
+    Remove hidden data with the Document Inspector.
+- RFC 9116: security.txt
+    https://www.rfc-editor.org/rfc/rfc9116
+    How a company tells researchers where to report a problem.
+- PHP: unsupported branches
+    https://www.php.net/eol.php
+    End-of-life dates for each PHP version.
+- Apache Tomcat 8.5: end of life
+    https://tomcat.apache.org/tomcat-85-eol.html
+    The announcement that support ended on 31 March 2024.
+
+PLEASE NOTE
+-----------
+- Saffronwing Logistics, its people, systems, addresses and every event in
+  this kit are made up for practice. Do not look them up or try them on the
+  internet.
+- Never search for, download or copy leaked passwords. Run OSINT tools only
+  on a domain you own or have written permission for.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

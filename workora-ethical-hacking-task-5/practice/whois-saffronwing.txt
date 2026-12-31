@@ -1,0 +1,24 @@
+# Made-up WHOIS record for practice (Workora Ethical Hacking kit). Real WHOIS servers answer
+# for registered domains such as example.com. In this practice world, treat saffronwing.example.com
+# as Saffronwing Logistics' own registered domain. Nothing here is real.
+Domain Name: SAFFRONWING.EXAMPLE.COM
+Registry Domain ID: D0000418273-EXAMPLE
+Registrar WHOIS Server: whois.registrar.example.com
+Registrar URL: https://registrar.example.com
+Updated Date: 2026-03-14T06:12:45Z
+Creation Date: 2014-07-02T09:41:10Z
+Registry Expiry Date: 2027-07-02T09:41:10Z
+Registrar: Example Registrar Pvt Ltd (made up)
+Registrar IANA ID: 9999
+Registrar Abuse Contact Email: abuse@registrar.example.com
+Domain Status: clientTransferProhibited
+Registrant Organization: Saffronwing Logistics Pvt Ltd
+Registrant State/Province: Maharashtra
+Registrant Country: IN
+Admin Email: it-admin@saffronwing.example.com
+Tech Name: Ravi Deshpande
+Tech Email: ravi.deshpande@saffronwing.example.com
+Tech Phone: +91.0000000000
+Name Server: NS1.SAFFRONWING.EXAMPLE.COM
+Name Server: NS2.DNSHOST.EXAMPLE.COM
+DNSSEC: unsigned

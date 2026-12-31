@@ -1,0 +1,10 @@
+date,platform,author,shown_as,text,picture_description
+2026-06-11,Professional network,Arjun Mehendale,"Finance Director, Saffronwing Logistics","Process change for our vendors: from July, all payment and bank-detail changes are approved by email from me directly.",
+2026-07-05,Professional network,Ravi Deshpande,"IT Manager, Saffronwing Logistics","We are hiring a Systems Administrator in Pune! Windows Server 2012 R2, Active Directory, Jenkins, Tomcat, MySQL and Redis. Apply to careers@saffronwing.example.com.",
+2026-08-14,Developer Q&A forum,ak_dev_swl,(profile links to code.example.com/ananya-k),"Tomcat 8.5.5 cannot reach db01.corp.saffronwing.internal:3306 after our upgrade, connection refused. Full config pasted below. (The post includes the database user and password; this kit leaves them out.)",
+2026-09-30,Professional network,Fatima Shaikh,"Accounts Executive, Saffronwing Logistics",First week at Saffronwing! Love my new ID card.,"Close-up of a staff ID card: full name, photo, staff number SW-0417 and barcode, all readable."
+2026-10-02,Microblog,Rohit Pawar,Fleet Coordinator,"Drivers: the new route sheet is on the portal. Sign in with your staff number for now, passwords coming next month.",
+2026-10-18,Photo-sharing app,Vikram Shinde,Warehouse Supervisor,Night shift crew at Chakan. Best team!,"Group photo. On the whiteboard behind them: ""WIFI: SWL-Warehouse"" and a password underneath, readable when zoomed in (not reproduced in this kit)."
+2026-11-02,Professional network,Karan Sawant,"Systems Administrator, Saffronwing Logistics","Proud to have finished our move to new firewalls and SSL VPN at Saffronwing. Next job: retiring the old FTP server, someday!",
+2026-11-20,Microblog,Neha Iyengar,Executive Assistant to the MD,"Packing for Meera's Singapore trip, 1 to 5 December. Big client meeting on the 3rd!",
+2026-11-28,Photo-sharing app,Tanvi Joshi,"Marketing, Saffronwing Logistics",Happy birthday to our MD Meera Kulkarni! Bruno the beagle came to the office party too.,"Cake reading ""Happy Birthday Meera, 29 Nov""; a beagle with a name tag ""Bruno""."

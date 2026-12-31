@@ -1,0 +1,11 @@
+email,breached_service,breach_date,added_to_service,data_exposed,how_passwords_were_stored
+ravi.deshpande@saffronwing.example.com,CargoChat Forum,2022-08-14,2023-01-20,Email addresses; Usernames; Passwords; IP addresses,"Hashed with MD5, no salt (weak)"
+karan.sawant@saffronwing.example.com,CargoChat Forum,2022-08-14,2023-01-20,Email addresses; Usernames; Passwords; IP addresses,"Hashed with MD5, no salt (weak)"
+rohit.pawar@saffronwing.example.com,CargoChat Forum,2022-08-14,2023-01-20,Email addresses; Usernames; Passwords; IP addresses,"Hashed with MD5, no salt (weak)"
+sales@saffronwing.example.com,QuickQuote Freight Marketplace,2024-02-02,2024-05-11,Email addresses; Names; Phone numbers; Company names; Passwords,Hashed with bcrypt (strong)
+sameer.gokhale@saffronwing.example.com,QuickQuote Freight Marketplace,2024-02-02,2024-05-11,Email addresses; Names; Phone numbers; Company names; Passwords,Hashed with bcrypt (strong)
+arjun.mehendale@saffronwing.example.com,QuickQuote Freight Marketplace,2024-02-02,2024-05-11,Email addresses; Names; Phone numbers; Company names; Passwords,Hashed with bcrypt (strong)
+priya.nair@saffronwing.example.com,SnapPrint Online,2023-05-19,2023-09-02,Email addresses; Names; Phone numbers; Physical addresses,No passwords in this breach
+tanvi.joshi@saffronwing.example.com,SnapPrint Online,2023-05-19,2023-09-02,Email addresses; Names; Phone numbers; Physical addresses,No passwords in this breach
+mkulkarni@saffronwing.example.com,OfficePerks Rewards,2021-11-03,2022-02-15,Email addresses; Passwords; Dates of birth; Security questions and answers,Stored as plain text
+ravi.deshpande@saffronwing.example.com,OfficePerks Rewards,2021-11-03,2022-02-15,Email addresses; Passwords; Dates of birth; Security questions and answers,Stored as plain text
